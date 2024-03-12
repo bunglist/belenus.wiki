@@ -37,12 +37,14 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 1. Staff roles shall have an enforced hierarchy (configurable by admin)
 1. Staff role capabilities shall only be usable on roles lower in the hierarchy
 1. User role configuration and operation shall be fully documented with step-by-step instructions
+
 ### Basic Admin Features
 1. Staff users with the appropriate role shall be able to Kick users and optionally purge X days of previous messages
 1. Staff users with the appropriate role shall be able to Ban users and optionally purge X days of previous messages
 1. Staff users with the appropriate role shall be able to Purge X days of a user's previous messages
 1. Staff users with the appropriate role shall be able to add informative pre-configured responses to short codes (such as FAQ or Rule responses)
 1. Basic admin feature configuration and use shall be fully documented with step-by-step instructions
+_what about adding a ban reason? If that comes under "basic admin feature configuration", then it probably needs to be more specific_
 
 ### Basic User Features
 1. Users shall be able to trigger informative messages pre-configured by staff, for example: responding to frequently asked questions
