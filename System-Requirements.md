@@ -13,7 +13,7 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 
 ### Scalability
 * _Intents?_ **discuss**
-* _Sharding?_ **discuss**
+* _Sharding?_ **discuss** [TQ Sharding](TQ-Sharding)
 
 ### Modularity
 
