@@ -9,6 +9,10 @@
 1. Deployment process shall be fully documented with step-by-step instructions
 1. Database shall be able to run either on the same node or a separate one
 
+### Scalability
+* _Intents?_
+* _Sharding?_
+
 ## Operation
 ### User Roles
 1. Permissions shall be controlled by assignment of roles to users
