@@ -15,6 +15,8 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 * _Intents?_ **discuss**
 * _Sharding?_ **discuss**
 
+### Modularity
+
 ## Operation
 ### Commands
 * _Specify command structure_ **discuss**
