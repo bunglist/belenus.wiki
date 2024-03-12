@@ -16,6 +16,10 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 * _Sharding?_
 
 ## Operation
+### Commands
+* _Specify command structure_
+* _Use slash commands? **discuss_**
+
 ### User Roles
 1. Permissions shall be controlled by assignment of roles to users
 1. Default role structure shall be provided for moderator and admin roles
