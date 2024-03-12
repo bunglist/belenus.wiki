@@ -2,6 +2,7 @@
 [NASA Guide: How to Write a Good Requirement](https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/)
 
 **Work in progress...**
+_Please add thoughts or notes to be integrated into this doc in italics_
 
 ## Hosting
 1. System shall be hosted on low cost (cloud) virtual machine(s)
