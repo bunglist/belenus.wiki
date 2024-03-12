@@ -4,7 +4,7 @@
 **Work in progress...**
 
 ## Hosting
-1. System shall be hosted on low cost cloud virtual machine(s)
+1. System shall be hosted on low cost (cloud) virtual machine(s)
 1. Deployment shall require no specialist skills
 1. Database shall be able to run either on the same node or a separate one
 
