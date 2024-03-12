@@ -6,6 +6,7 @@
 ## Hosting
 1. System shall be hosted on low cost (cloud) virtual machine(s)
 1. Deployment shall require no specialist skills
+1. Deployment process shall be fully documented with step-by-step instructions
 1. Database shall be able to run either on the same node or a separate one
 
 ## Operation
@@ -21,10 +22,12 @@
 1. Elective roles shall be assignable by a user to themselves during Discord's server "onboarding" process (configurable by admin)
 1. Staff roles shall have an enforced hierarchy (configurable by admin)
 1. Staff role capabilities shall only be usable on roles lower in the hierarchy
+1. User role configuration and operation shall be fully documented with step-by-step instructions
 ### Basic Admin Features
 1. Staff users with the appropriate role shall be able to Kick users and optionally purge X days of previous messages
 1. Staff users with the appropriate role shall be able to Ban users and optionally purge X days of previous messages
 1. Staff users with the appropriate role shall be able to Purge X days of a user's previous messages
+1. Basic admin feature configuration and use shall be fully documented with step-by-step instructions
 
 ### Advanced Features
 
@@ -32,6 +35,9 @@
 ## Maintenance
 1. System maintenance shall be automated where possible
 1. System maintenance shall not require specialist skills
+1. Maintenance processes shall be fully documented with step-by-step instructions
 ### Backup and Restore
 1. System configuration shall be backed up at regular intervals (configurable by admin)
 1. System configuration shall be able to be restored from backup by an admin
+1. The backup process shall be fully documented with step-by-step instructions
+1. The restore process shall be fully documented with step-by-step instructions
