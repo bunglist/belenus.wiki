@@ -12,16 +12,16 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 1. Database shall be able to run either on the same node or a separate one
 
 ### Scalability
-* _Intents?_ **discuss**
+* _Intents?_ **discuss** [TQ Intents](TQ-Intents)
 * _Sharding?_ **discuss** [TQ Sharding](TQ-Sharding)
 
 ### Modularity
 
 ## Operation
 ### Commands
-* _Specify command structure_ **discuss**
-* _Use slash commands?_ **discuss**
-* _Web dashboard?_ **discuss**
+* _Specify command structure_ **discuss** [TQ Commands](TQ-Commands)
+* _Use slash commands?_ **discuss** [TQ Commands](TQ-Commands)
+* _Web dashboard?_ **discuss** [TQ Dashboard](TQ-Dashboard)
 
 ### User Roles
 1. Permissions shall be controlled by assignment of roles to users
