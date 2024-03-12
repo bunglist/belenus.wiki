@@ -18,7 +18,7 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 ## Operation
 ### Commands
 * _Specify command structure_
-* _Use slash commands? **discuss_**
+* _Use slash commands?_ **discuss**
 
 ### User Roles
 1. Permissions shall be controlled by assignment of roles to users
