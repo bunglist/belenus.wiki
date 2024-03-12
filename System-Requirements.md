@@ -12,13 +12,14 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 1. Database shall be able to run either on the same node or a separate one
 
 ### Scalability
-* _Intents?_
-* _Sharding?_
+* _Intents?_ **discuss**
+* _Sharding?_ **discuss**
 
 ## Operation
 ### Commands
-* _Specify command structure_
+* _Specify command structure_ **discuss**
 * _Use slash commands?_ **discuss**
+* _Web dashboard?_ **discuss**
 
 ### User Roles
 1. Permissions shall be controlled by assignment of roles to users
