@@ -31,7 +31,7 @@
 
 ### Advanced Features
 
-### Spam control
+#### Spam control
 1. Spam detection rules shall be able to detect repeated posts and trigger an admin-configurable reaction
 1. Spam detection rules shall be able to detect posts matching a regular expression from a predefined list and trigger an admin-configurable reaction
 
