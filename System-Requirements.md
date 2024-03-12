@@ -44,6 +44,7 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 1. Staff users with the appropriate role shall be able to Purge X days of a user's previous messages
 1. Staff users with the appropriate role shall be able to add informative pre-configured responses to short codes (such as FAQ or Rule responses)
 1. Basic admin feature configuration and use shall be fully documented with step-by-step instructions
+
 _what about adding a ban reason? If that comes under "basic admin feature configuration", then it probably needs to be more specific_
 
 ### Basic User Features
