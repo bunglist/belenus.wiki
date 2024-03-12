@@ -1,5 +1,37 @@
 # System Requirements
+**Work in progress...**
 
 [NASA Guide: How to Write a Good Requirement](https://www.nasa.gov/reference/appendix-c-how-to-write-a-good-requirement/)
 
-TBA
+## Hosting
+1. System shall be hosted on low cost cloud virtual machine(s)
+1. Deployment shall require no specialist skills
+1. Database shall be able to run either on the same node or a separate one
+
+## Operation
+### User Roles
+1. Permissions shall be controlled by assignment of roles to users
+1. Default role structure shall be provided for moderator and admin roles
+1. Users with the appropriate role shall be able to create new roles
+1. Users with the appropriate role shall be able to edit existing roles
+1. Users with the appropriate role shall be able to delete existing roles
+1. Users with the appropriate role shall be able to add users to existing roles
+1. Users with the appropriate role shall be able to remove users from existing roles
+1. Elective roles shall be assignable by a user to themselves by clicking on an emote reaction (configurable by admin)
+1. Elective roles shall be assignable by a user to themselves during Discord's server joining process (configurable by admin)
+1. Staff roles shall have an enforced hierarchy (configurable by admin)
+1. Staff role capabilities shall only be usable on roles lower in the hierarchy
+### Basic Admin Features
+1. Staff users with the appropriate role shall be able to Kick users and optionally purge X days of previous messages
+1. Staff users with the appropriate role shall be able to Ban users and optionally purge X days of previous messages
+1. Staff users with the appropriate role shall be able to Purge X days of a user's previous messages
+
+### Advanced Features
+
+
+## Maintenance
+1. System maintenance shall be automated where possible
+1. System maintenance shall not require specialist skills
+### Backup and Restore
+1. System configuration shall be backed up at regular intervals (configurable by admin)
+1. System configuration shall be able to be restored from backup by an admin
