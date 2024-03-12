@@ -27,7 +27,11 @@
 1. Staff users with the appropriate role shall be able to Kick users and optionally purge X days of previous messages
 1. Staff users with the appropriate role shall be able to Ban users and optionally purge X days of previous messages
 1. Staff users with the appropriate role shall be able to Purge X days of a user's previous messages
+1. Staff users with the appropriate role shall be able to add informative pre-configured responses to short codes (such as FAQ or Rule responses)
 1. Basic admin feature configuration and use shall be fully documented with step-by-step instructions
+
+### Basic User Features
+1. Users shall be able to trigger informative messages pre-configured by staff, for example: responding to frequently asked questions
 
 ### Advanced Features
 
