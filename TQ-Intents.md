@@ -13,4 +13,4 @@ the bot will not look at the activities of server members.
 to determine if they violate scam/spam rules.
 
 `Guild Members` intent is not required, the bot will not scan the member lists of the guilds
-the bot is in
+the bot is in. 
