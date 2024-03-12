@@ -18,7 +18,7 @@
 1. Users with the appropriate role shall be able to add users to existing roles
 1. Users with the appropriate role shall be able to remove users from existing roles
 1. Elective roles shall be assignable by a user to themselves by clicking on an emote reaction (configurable by admin)
-1. Elective roles shall be assignable by a user to themselves during Discord's server joining process (configurable by admin)
+1. Elective roles shall be assignable by a user to themselves during Discord's server "onboarding" process (configurable by admin)
 1. Staff roles shall have an enforced hierarchy (configurable by admin)
 1. Staff role capabilities shall only be usable on roles lower in the hierarchy
 ### Basic Admin Features
