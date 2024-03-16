@@ -16,6 +16,8 @@ The listed commands will be used via the slash commands built into discord (opti
 - Argument Options
   1. dashboard
 
+- See Also: [TQ Dashboard](TQ-Dashboard)
+
 ### prefix
 
 - Command will set a prefix to use slash commands with a different prefix
