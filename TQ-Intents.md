@@ -47,6 +47,8 @@ the bot is in.
 
 ## Why should this intent be enabled?
 
+- When someone is banned, we could notify other guilds which have that account that they were banned & what for (if they didn't follow the rules in 1 server, what are the chances they'll follow the rules in another?)
+
 ## Why should be disable this intent?
 
 ## Conclusion
