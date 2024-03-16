@@ -9,9 +9,11 @@ Message content and Guild Members are self explanatory.
 # `Guild Presence` intent
 
 This intent causes the bot to receive status update events from members (e.g. user xyz is now playing factorio).
-In large servers this can cause the bot to seem sluggish as the number of events per second is very high
+In large servers this can cause the bot to seem sluggish as the number of events per second is very high.
 
 ## Why should this intent be enabled?
+
+- None really
 
 ## Why should be disable this intent?
 
@@ -19,6 +21,8 @@ In large servers this can cause the bot to seem sluggish as the number of events
 - Could be seen as an invasion of privacy by bot users.
 
 ## Conclusion
+
+This intent will be disabled.
 
 # `Message content` intent
 
