@@ -93,11 +93,18 @@ The listed commands will be used via the slash commands built into discord (opti
 - Argument Options
   1. server
 
-### help
+## help command
 
-- Command will send an embed with pagination in the channel with help topics on different commands
+- Command can be run with a `-h`, `-?` or `--help` flag to any given command
+- Command can be run with `[prefix] man [opt. sect. number] command`
+- Command will send an embed with pagination in the channel with help topics.
 - Argument Options
   1. help
+- Similar to Linux manpages.
+- Sections list:
+  1. contain help with commands
+  2. reserved for module level help (version 2)
+  3. bot features help
 
 ## Custom Commands
 
