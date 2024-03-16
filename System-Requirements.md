@@ -22,6 +22,8 @@ _Please add thoughts or notes to be integrated into this doc in italics_
 * _Specify command structure_ **discuss** [TQ Commands](TQ-Commands)
 * _Use slash commands?_ **discuss** [TQ Commands](TQ-Commands)
 * _Web dashboard?_ **discuss** [TQ Dashboard](TQ-Dashboard)
+* Errors parsing commands must be communicated to the user clearly
+  * E.G. `^ban --time two weeks @abc` => `two` could not be parsed into a time.
 
 ### User Roles
 1. Permissions shall be controlled by assignment of roles to users
