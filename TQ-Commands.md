@@ -77,7 +77,7 @@ The listed commands will be used via the slash commands built into discord (opti
 - Argument Options
   1. note
 
-### slow
+### slow [minimum time per message, default: 3 seconds]
 
 - Command will put the channel it was used in slowmode
 - Argument Options
