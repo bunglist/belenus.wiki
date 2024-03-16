@@ -8,12 +8,15 @@ Message content and Guild Members are self explanatory.
 
 # `Guild Presence` intent
 
-`Guild Presence` intent is should not required for the current feature set of this bot,
-the bot will not look at the activities of server members.
+This intent causes the bot to receive status update events from members (e.g. user xyz is now playing factorio).
+In large servers this can cause the bot to seem sluggish as the number of events per second is very high
 
 ## Why should this intent be enabled?
 
 ## Why should be disable this intent?
+
+- Not necessary for the current feature set
+- Could be seen as an invasion of privacy by bot users.
 
 ## Conclusion
 
