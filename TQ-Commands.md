@@ -68,6 +68,8 @@ The listed commands will be used via the slash commands built into discord (opti
 - Argument Options
   1. clean
 
+- Are you sure this is necessary? I imagine the bot would have to iterate through every message ever sent in the channel to find it's messages, which would be a huge stress on bandwidth. 
+
 ### note
 
 - Command will send the user a dm with information on next steps (e.g. add note, view notes, remove note)
