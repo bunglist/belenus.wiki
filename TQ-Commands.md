@@ -120,7 +120,7 @@ The listed commands will be used via the slash commands built into discord (opti
 
 ### custom
 
-- Command will create a custom command (will also be available in the web dashboard)
+- Command will create a custom command (will also be available in the web dashboard [if applicable])
 - Argument Options
   1. custom enable _commandName_
   2. custom disable _commandName_
