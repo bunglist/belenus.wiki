@@ -93,6 +93,12 @@ The listed commands will be used via the slash commands built into discord (opti
 - Argument Options
   1. server
 
+### bot
+
+- Command will send a message in the channel the command was sent in with information about the bot
+- Argument Options
+  1. bot
+ 
 ## help command
 
 - Command can be run with a `-h`, `-?` or `--help` flag to any given command
