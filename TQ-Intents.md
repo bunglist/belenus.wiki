@@ -21,9 +21,6 @@ the bot will not look at the activities of server members.
 
 Message content intent allows access to the message content.
 
-`Message content` intent may be required, the bot must be able to access the contents of messages
-to determine if they violate scam/spam rules.
-
 ## Why should this intent be enabled?
 
 - Allows for advanced spam/scam detection
@@ -32,6 +29,7 @@ to determine if they violate scam/spam rules.
 ## Why should be disable this intent?
 
 - Requires a lot more bandwidth to handle events with message content at high volumes.
+- Intent will require verification past 100 servers
 
 ## Conclusion
 
