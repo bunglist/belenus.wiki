@@ -58,6 +58,10 @@ _what about adding a ban reason? If that comes under "basic admin feature config
 1. Spam detection rules shall be able to detect repeated posts and trigger an admin-configurable reaction
 1. Spam detection shall be able to detect posts matching a regular expression from a predefined list and trigger an admin-configurable reaction
 
+#### Raid Management
+1. Lockdown mode shall be provided to the admin to prevent all non-admins from talking in all channels
+1. Panic mode shall be provided to the admin to prevent all new joins from talking in channels
+
 ## Maintenance
 1. System maintenance shall be automated where possible
 1. System maintenance shall not require specialist skills
