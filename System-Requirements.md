@@ -62,6 +62,10 @@ _what about adding a ban reason? If that comes under "basic admin feature config
 1. Lockdown mode shall be provided to the admin to prevent all non-admins from talking in all channels
 1. Panic mode shall be provided to the admin to prevent all new joins from talking in channels
 
+#### Backup and restore
+1. Staff users with the appropriate role shall be able to request a backup of the server's state
+1. Staff users with the appropriate role shall be able to restore a server's permmissions and channels state from a backup.
+
 ## Maintenance
 1. System maintenance shall be automated where possible
 1. System maintenance shall not require specialist skills
