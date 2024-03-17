@@ -64,7 +64,7 @@ _what about adding a ban reason? If that comes under "basic admin feature config
 
 #### Backup and restore
 1. Staff users with the appropriate role shall be able to request a backup of the server's state
-1. Staff users with the appropriate role shall be able to restore a server's permmissions and channels state from a backup.
+1. Staff users with the appropriate role shall be able to restore a server's permissions and channels state from a backup.
 
 ## Maintenance
 1. System maintenance shall be automated where possible
