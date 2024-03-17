@@ -36,7 +36,6 @@ Message content intent allows access to the message content.
 ## Why should be disable this intent?
 
 - Requires a lot more bandwidth to handle events with message content at high volumes.
-- Intent will require verification past 100 servers
 
 ## Conclusion
 
