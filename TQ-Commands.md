@@ -1,6 +1,7 @@
 # Discuss Commands
 
-The listed commands will be used via the slash commands built into discord (optionally you can set a prefix and use them as non slash commands)
+The listed commands will be used via the slash commands built into discord (optionally you can set a prefix and use them as non slash commands) 
+- See Also: [Command Flags](Command-Flags)
 
 ## Server
 
