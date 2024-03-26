@@ -28,6 +28,14 @@
  - More code to implement
  - **See also**: [TQIntents](TQ-Intents#message-content-intent)
 
+### Should we do both slash commands AND non-slash commands?
+
+### Pros:
+- All of the pros of slash & non-slash commands respectively
+
+### Cons:
+- Slash and non-slash commands would still have different feature-sets, and it may be difficult to communicate to a user which supports what.
+
 
 ## Commands
 
@@ -79,7 +87,7 @@
 ### Prefix
 
 #### What does the command do?
-- Wanrs the user that the broke the rules
+- Warns the user that the broke the rules
 
 #### Should we have this command?
 
