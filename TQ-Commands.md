@@ -127,6 +127,32 @@
 #### Cons:
  - Discord already has ban functionality (and the recording of it, including a reason) inbuilt so this may be seen as redundant
 
+### Role
+
+#### What does the command do?
+- Gives a role to a specified user.
+
+#### Should we have this command?
+
+#### Pros:
+ - ??
+
+#### Cons:
+ - I don't see how this would be useful beyond Discord's existing functionality
+
+### Mute
+
+#### What does the command do?
+ - Prevents a user from sending messages for a specified period
+
+#### Should we have this command?
+
+#### Pros:
+ - ??
+
+#### Cons:
+ - ??
+
 ### Note
 
 #### What does the command do?
