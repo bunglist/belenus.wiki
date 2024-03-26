@@ -84,7 +84,7 @@
 
 ## Moderation
 
-### Prefix
+### Warn
 
 #### What does the command do?
 - Warns the user that the broke the rules
@@ -100,17 +100,29 @@
 #### Cons:
  - ??
 
- ### Kick
+### Kick
 
 #### What does the command do?
-- 
+- Forces a user to leave a guild (but they can still join back immediately).
 
 #### Should we have this command?
 
 #### Pros:
- - Can choose whatever prefix you would like
+ - Keep record of reasons for kicks (and of the kicks themselves - discord's audit log deletes old records)
 
 
 #### Cons:
- - Requires us to do non slash 
- commands
+ - It may seem a bit redundant, given that discord has kick functionality inbuilt
+
+### Ban
+
+#### What does the command do?
+- Forces a user to leave a guild, and disallows them from joining back for a specified period of time (or indefinitely).
+
+#### Should we have this command?
+
+#### Pros:
+ - Parity with kick records
+
+#### Cons:
+ - Discord already has ban functionality (and the recording of it, including a reason) inbuilt so this may be seen as redundant
