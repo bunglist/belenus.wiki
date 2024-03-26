@@ -126,3 +126,25 @@
 
 #### Cons:
  - Discord already has ban functionality (and the recording of it, including a reason) inbuilt so this may be seen as redundant
+
+### Note
+
+#### What does the command do?
+- Allows a moderator to record something about a user
+
+#### Pros:
+- Would be useful for a more complete history of infractions (including ones which are perhaps too minor to give them an official warning for)
+
+#### Cons:
+- Not sure if this would be useful beyond the use case of warn.
+
+### Slow
+
+#### What does the command do?
+- Allows a moderator to set an amount of slowmode for a given time, with a given reason
+
+#### Pros:
+- Allows better recordkeeping of such information
+
+#### Cons:
+- ??
