@@ -44,7 +44,7 @@
  - Helps with figuring out the issue without having to go to the server to look at logs
 
 #### Cons:
- - ??
+ - If we have a diagnose command, then what should failing commands show when not using diagnose? should it do nothing at all? should it be intentionally vague? In the end, it's probably better to just show users the error when they type the command.
 
 ### Dashboard
 
